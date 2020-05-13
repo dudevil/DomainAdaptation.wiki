@@ -11,4 +11,6 @@ Experiments setting:
 | **Alexnet_domain_dropout**           | dropout_dann | true           | false         |     1.0         |0.61719| 1.0           |       0.58203       |
 | **Alexnet_domain_and_class_dropout** | dropout_dann | true           | true          |       1.0        |0.62370 |  1.0.                |    0.59375    |
 
+![Alexnet_dropout](https://user-images.githubusercontent.com/17096401/81830618-f80ae600-9544-11ea-9b9a-80e5e54c8fbd.png)
+
 
