@@ -1,12 +1,12 @@
-## MNIST (Dima)
-
-See [Dima's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experiments-(Dima))
-
 ## ADDA (Ivan)
 
 See [Ivan's experiments -> ADDA](https://github.com/dudevil/DomainAdaptation/wiki/Experiments-(Ivan))
 
-## AlexNet(Boris, Katya, Masha)
+## DANN - MNIST (Dima)
+
+See [Dima's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experiments-(Dima))
+
+## DANN - AlexNet(Boris, Katya, Masha)
 
 ### A->W experiments with different dropout
 
@@ -45,7 +45,5 @@ See [Ivan's experiments -> ADDA](https://github.com/dudevil/DomainAdaptation/wik
 Наш эксперимент |0.94 | 0.934 | 0.975
 Статья |0.964 | 0.961 | -
 
-
-
-## ResNet50(Anya, Boris, Ivan, Katya, Masha)
+## DANN - ResNet50(Anya, Boris, Ivan, Katya, Masha)
 
