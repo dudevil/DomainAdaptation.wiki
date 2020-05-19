@@ -9,7 +9,7 @@ Because of the poor quality on Office-31 dataset in the beginning, we decided to
 | MNIST   | SVHN    | 0.8823          | 0.2006       | 0.2601        |            |               |        | |
 | SVHN    | MNIST   | 0.9902          | 0.6489       | 0.6161        | **0.8353** | 0.7385        |        | |
 | MNIST   | USPS    | 0.9681          | 0.4036       | 0.7634        |            |               | 0.9413 | |
-| USPS    | MNIST   | 0.9902          | 0.6225       | 0.9037        | **0.9410** | 0.9010 | 0.8205 | 0.9010 |
+| USPS    | MNIST   | 0.9902          | 0.6225       | 0.9037        | **0.9410** |  | 0.8205 | 0.9010 |
 
 Following parameters were used for training:
 - `batch_size` = 32
