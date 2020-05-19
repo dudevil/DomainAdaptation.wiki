@@ -65,7 +65,7 @@ ResNet with domain loss | 0.8503 | 0.9154 | 0.9263 | 0.7902 | 0.6708 | 0.7109 |
 
 
 **ADDA**
- | MNIST->USPS | USPS->MNIST | MNIST->MNISTM | 
+Model | MNIST->USPS | USPS->MNIST | MNIST->MNISTM | 
 --- | --- | --- | --- |
 source | 0.8457 | 0.5877 | 0.5535 |
 ADDA   | 0.9413 | 0.8205 | 0.6396 |
