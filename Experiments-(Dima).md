@@ -17,4 +17,6 @@ Following parameters were used for training:
 - `n_epochs` = 800
 - `domain_head` = mnist_dann
 
-![val_prediction_loss](https://user-images.githubusercontent.com/26671386/82315080-6d5a3900-99d3-11ea-9455-610737a73efe.png) ![val_domain_loss](https://user-images.githubusercontent.com/26671386/82315112-7e0aaf00-99d3-11ea-8595-93b3b3186f56.png) ![trg_accuracy](https://user-images.githubusercontent.com/26671386/82315206-a4c8e580-99d3-11ea-9744-e9c8bab948d1.png)
+![trg_acc](https://user-images.githubusercontent.com/26671386/82315428-f2455280-99d3-11ea-912e-33c73fd8cc84.png) 
+![pred_loss](https://user-images.githubusercontent.com/26671386/82315577-26b90e80-99d4-11ea-9dae-0ef2117e1a2e.png) 
+![domain_loss](https://user-images.githubusercontent.com/26671386/82315650-46e8cd80-99d4-11ea-9bdf-51708f88bca0.png)
