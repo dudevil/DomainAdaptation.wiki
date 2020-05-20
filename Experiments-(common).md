@@ -75,10 +75,10 @@ N|Model |Frozen| Bottleneck | Domain head | Class head | A → W | D→ W | W→
 7|DANN Resnet Frozen (Anya)|all | - | vanilla | get_resnet50 | 0.73438 | 0.95573 |0.99554|0.77455|0.62749| 0.63175 |
 8|DANN Resnet Frozen 141 (Anya)| 141 | - | vanilla | get_resnet50 |0.76172|0.97526|0.99777|0.78125|0.65270|0.63849 |
 9|DANN Resnet Frozen 129 (Anya)|129 | - |vanilla|get_resnet50|0.76693 |**0.98307**|**1.0**|0.77679|0.65554|0.63849 |
-10|DANN ResNet 0 freeze without domain loss (Ivan-exp2)|0 | ? | ? | ? | 0.5443 | - | - | - | - | - |
-11|DANN ResNet 72 freeze without domain loss (Ivan-exp2)| 72 | ? | ? | ? |0.7348 | - | - | - | - | - |
-12|DANN ResNet 129 freeze without domain loss (Ivan-exp2)|129 | ? | ? | ? | 0.7849 | - | - | - | - | - |
-13|DANN ResNet 141 freeze with domain loss (Ivan-exp2)|141 | ? | ? | ? | 0.71484| - | - |0.62708| 0.63246 | 0.67543 |
+10|DANN ResNet 0 freeze without domain loss (Ivan-exp2)|0 | ? | ? | ? | 0.5443 | 
+11|DANN ResNet 72 freeze without domain loss (Ivan-exp2)| 72 | ? | ? | ? |0.7348 | 
+12|DANN ResNet 129 freeze without domain loss (Ivan-exp2)|129 | ? | ? | ? | 0.7849 | 
+13|DANN ResNet 141 freeze with domain loss (Ivan-exp2)|141 | ? | ? | ? | 0.71484| | |0.62708| 0.63246 | 0.67543 |
 14|DANN ResNet 141 freeze without domain loss (Ivan-exp2)|141|?|?|?|0.77995|0.96875|0.99583|0.79583|0.63565|0.63175 |
 |||||||
 15|DANN Rich ResNet Frozen (Anya)| all | - | vanilla |  get_resnet50_rich_classifier |0.74740 |
@@ -91,9 +91,9 @@ N|Model |Frozen| Bottleneck | Domain head | Class head | A → W | D→ W | W→
 22|DANN Rich ResNet Frozen 141 Bottleneck 1024 (Anya)| 141 | 1024 | vanilla |  get_resnet50_rich_classifier |**0.87891** | | | | | **0.71626** |
 23|DANN Rich ResNet Frozen 141 Bottleneck 2048 (Anya)| 141 | 2048 | vanilla |  get_resnet50_rich_classifier |0.86068 | | | | |  0.6985 |
 |||||||
-24|Resnet_vanilla(Katya) |? | ? | vanilla | vanilla |0.78255|||||||
-25|Resnet_domain_dropout(Katya)|? | ? | dropout | vanilla |0.85286||||||
-26|Resnet_domain_and_class_dropout(Katya) |? | ? | dropout | dropout |0.85156 | |||||
+24|Resnet_vanilla(Katya) |141 | 2048 | vanilla | vanilla |0.78255|||||||
+25|Resnet_domain_dropout(Katya)|141 | 2048 | dropout | vanilla |0.85286||||||
+26|Resnet_domain_and_class_dropout(Katya) |141 | 2048 | dropout | dropout |0.85156 | |||||
 27|DANN ResNet50 domain dropout Bottleneck 256 (Masha)|? | 256 | dropout | ? |0.857 ||||||
 28|dropout domain head (Boris) | ? | ? | dropout | ? |0.82292 | 0.97656 | 0.99375 | 0.78125 | 0.64453 | 0.66264 |
 29|ResNet with domain loss	(Ivan-exp4) |? | ? | ? | ? |0.71484|||0.62708|0.63246|0.67543|
