@@ -61,7 +61,7 @@ See [Dima's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experi
 
 
 ### AlexNet with different bottleneck size (Masha)
-[Masha's experiments - ResNet50](https://github.com/dudevil/DomainAdaptation/wiki/Experiments-(Masha))
+[Masha's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experiments-(Masha))
 Сравнение архитектур с размерностью в bottleneck-слое 256 (из статьи) и 2048
 
 ## DANN - ResNet50(Anya, Boris, Ivan, Katya, Masha)
@@ -119,3 +119,7 @@ N|Model |Frozen| Bottleneck | Domain head | Class head | A → W | D→ W | W→
 | :--- | :---: | :---: | :---: | :---: |
 | **resnet50_no_crop**| 1.0 |0.85156 |1.0 | 0.84766|
 | **resnet50_with_crop**|  1.0 | 0.83984 | 1.0 | 0.82161 |
+
+### Different input normalization for Alexnet backbone (Masha)
+[Masha's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experiments-(Masha))
+Сравнение различных вариантов нормализации изображений на входе сети
