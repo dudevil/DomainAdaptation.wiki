@@ -80,11 +80,11 @@ N|Model |Frozen| Bottleneck | Domain head | Class head | A → W | D→ W | W→
 7|DANN Resnet Frozen (Anya)|all | - | vanilla | get_resnet50 | 0.73438 | 0.95573 |0.99554|0.77455|0.62749| 0.63175 |
 8|DANN Resnet Frozen 141 (Anya)| 141 | - | vanilla | get_resnet50 |0.76172|0.97526|0.99777|0.78125|0.65270|0.63849 |
 9|DANN Resnet Frozen 129 (Anya)|129 | - |vanilla|get_resnet50|0.76693 |**0.98307**|**1.0**|0.77679|0.65554|0.63849 |
-10|DANN ResNet 0 freeze without domain loss (Ivan-exp2)|0 | ? | ? | ? | 0.5443 | 
-11|DANN ResNet 72 freeze without domain loss (Ivan-exp2)| 72 | ? | ? | ? |0.7348 | 
-12|DANN ResNet 129 freeze without domain loss (Ivan-exp2)|129 | ? | ? | ? | 0.7849 | 
-13|DANN ResNet 141 freeze with domain loss (Ivan-exp2)|141 | ? | ? | ? | 0.71484| | |0.62708| 0.63246 | 0.67543 |
-14|DANN ResNet 141 freeze without domain loss (Ivan-exp2)|141|?|?|?|0.77995|0.96875|0.99583|0.79583|0.63565|0.63175 |
+10|DANN ResNet 0 freeze without domain loss (Ivan-exp2)|0 | - | vanilla | get_resnet50 | 0.5443 | 
+11|DANN ResNet 72 freeze without domain loss (Ivan-exp2)| 72 | - | vanilla | get_resnet50 |0.7348 | 
+12|DANN ResNet 129 freeze without domain loss (Ivan-exp2)|129 | - | vanilla | get_resnet50 | 0.7849 | 
+13|DANN ResNet 141 freeze with domain loss (Ivan-exp2)|141 | - | vanilla | get_resnet50 | 0.71484| | |0.62708| 0.63246 | 0.67543 |
+14|DANN ResNet 141 freeze without domain loss (Ivan-exp2)|141| - | vanilla | get_resnet50|0.77995|0.96875|0.99583|0.79583|0.63565|0.63175 |
 |||||||
 15|DANN Rich ResNet Frozen (Anya)| all | - | vanilla |  get_resnet50_rich_classifier |0.74740 |
 16|DANN Rich ResNet Frozen 141 (Anya)| 141 | - | vanilla | get_resnet50_rich_classifier|0.85677|| | | | 0.70916 |
@@ -101,11 +101,11 @@ N|Model |Frozen| Bottleneck | Domain head | Class head | A → W | D→ W | W→
 26|Resnet_domain_and_class_dropout(Katya) |141 | 2048 | dropout | dropout |0.85156 | |||||
 27|DANN ResNet50 domain dropout Bottleneck 256 (Masha)|? | 256 | dropout | ? |0.857 ||||||
 28|dropout domain head (Boris) | ? | ? | dropout | ? |0.82292 | 0.97656 | 0.99375 | 0.78125 | 0.64453 | 0.66264 |
-29|ResNet with domain loss	(Ivan-exp4) |? | ? | ? | ? |0.71484|||0.62708|0.63246|0.67543|
-30|ResNet without domain loss (Ivan-exp4)|? | ? | ? | ? |0.77995|0.96875|0.99583|0.79583|0.63565|0.63175|
-31|vanilla domain head - 141 layer freeze(Ivan-exp1)|141|?|vanilla|?|0.8451|0.9349|0.9754|**0.7969**|**0.6719**| 0.6893 |
-32|without domain loss 141 layer freeze (Ivan-exp1) |141 |?| ?| ?|0.7604|0.9674 | 0.9911 | 0.7924 | 0.6403 | 0.6317 |
-33|test5 classificator - 141 layer freeze(Ivan-exp5)|141|?|?|?| 0.8503 | 0.9154 | 0.9263 | 0.7902 | 0.6708 | 0.7109 |
+29|ResNet with domain loss	(Ivan-exp4) |141 | 2048 | vanilla | ? |0.71484|||0.62708|0.63246|0.67543|
+30|ResNet without domain loss (Ivan-exp4)|141 | 2048 | vanilla | ? |0.77995|0.96875|0.99583|0.79583|0.63565|0.63175|
+31|vanilla domain head - 141 layer freeze(Ivan-exp1)|141|2048|vanilla|?|0.8451|0.9349|0.9754|**0.7969**|**0.6719**| 0.6893 |
+32|without domain loss 141 layer freeze (Ivan-exp1) |141 |2048|vanilla| ?|0.7604|0.9674 | 0.9911 | 0.7924 | 0.6403 | 0.6317 |
+33|test5 classificator - 141 layer freeze(Ivan-exp5)|141|2048|vanilla|?| 0.8503 | 0.9154 | 0.9263 | 0.7902 | 0.6708 | 0.7109 |
 
 #### Class heads at table:
 
