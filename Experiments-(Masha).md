@@ -12,6 +12,10 @@
 
 ![alexnet_dann_a_w_2048_vs_256](https://user-images.githubusercontent.com/8926674/81848542-f13c9d00-955d-11ea-8d4b-45b525fd8ad1.png)
 
+Сравнение различных вариантов нормализации изображений на входе сети:
+
+![alexnet_dann_different_preprocessing](https://user-images.githubusercontent.com/8926674/82514433-6be95780-9b1e-11ea-93ee-82523e03f9e2.png)
+
 Итоги на A->W, D->W, W->D:
 
 (Среднее значение итоговой метрики в конце 200 эпохи)
