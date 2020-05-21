@@ -43,9 +43,14 @@
 
 ### Resnet-50
 
-Если использовать Resnet-50 с  bottleneck слоем в основном классификаторе и дропаутом в классификаторе домена на задаче A->W (только один запуск обучения):
+Если использовать Resnet-50 (заморожено 129 блоков) с  bottleneck слоем размера 2048 в основном классификаторе и дропаутом в классификаторе домена на задаче A->W:
 
-![resnet_a_w](https://user-images.githubusercontent.com/8926674/81848567-fef22280-955d-11ea-98e6-72e35784d824.png)
+![resnet_dann](https://user-images.githubusercontent.com/8926674/82579363-5a439680-9b96-11ea-8dd4-f90f69f01356.png)
+
+Финальный скор по 3 усреднениям:
 DANN  | Source-Only | Target-Only |
 --- | --- | --- |
-0.857 | 0.783 | 0.987
+0.8307 | 0.712 | 0.987
+
+Сравнение описанной выше архитектуры с финальной архитектурой resnet_rich:
+![resnet_dann_different_architectures](https://user-images.githubusercontent.com/8926674/82579456-819a6380-9b96-11ea-9253-be21043d7d36.png)
