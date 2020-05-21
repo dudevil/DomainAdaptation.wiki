@@ -24,7 +24,7 @@ See [Dima's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experi
 | **Alexnet_vanilla (Katya)**| vanilla-dann | true|false | false | 1.0 |0.59375 |0.9989 | 0.48698|
 | **Alexnet_domain_dropout (Katya)**| dropout_dann | true| true | false | 1.0 | 0.61719 | 1.0 | 0.58203 |
 | **Alexnet_domain_dropout (Boris)**| dropout_dann | true| true | false | ? | 0.61719 | ? | ? |
-| **Alexnet_domain_dropout (Masha)**| dropout_dann | true| true | false | ? | ? | ? | 0.595 (mean of several) |
+| **Alexnet_domain_dropout (Masha)**| dropout_dann | true| true | false | 1.0 | 0.6302 | 1.0 | 0.605 (mean of 3 launches) |
 | **Paper DANN**| dropout_dann | true | true | ? | - | 0.73 | - | - |
 | **Alexnet_domain_and_class_dropout (Katya)** | dropout_dann | true| true | true | 1.0 |0.62370 | 1.0 | 0.59375 |
 
@@ -33,26 +33,31 @@ See [Dima's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experi
 | --- | --- | --- | --- | --- | --- | --- |
 |DANN Paper | 0.73 | 0.964 | 0.992 | - | - | - |
 |Our (Boris) | 0.61719 | 0.88281 | 0.95625 | 0.55625 | 0.41619 | 0.45668 |
-|Our (Masha) | 0.595 | 0.94 | - | - | - | - |
+|Our (Masha) | 0.605 | 0.9231 | 0.9625 | - | - | - |
 
-### A->W and D->W DANN and Source/Target only (Masha):
+### A->W, D->W, W->D DANN and Source/Target only (Masha):
+(Среднее значение итоговой метрики в конце 200 эпохи)
 
 #### A->W
-(Среднее значение итоговой метрики в конце 200 эпохи)
 
 Результаты  |DANN  | Source-Only |Target-Only |
 --- | --- | --- |  --- |
-Наш эксперимент |0.595 | 0.4518 | 0.95
+Наш эксперимент |0.605 | 0.4748 | 0.9875
 Статья |0.73 | 0.642 | -
 
 #### D->W
 
-(Значение итоговой метрики в конце 200 эпохи, без усреднения, только по одному запуску)
+Результаты  |DANN  | Source-Only |Target-Only |
+--- | --- | --- |  --- |
+Наш эксперимент |0.9231 | 0.9214 | 0.9875
+Статья |0.964 | 0.961 | -
+
+#### W->D
 
 Результаты  |DANN  | Source-Only |Target-Only |
 --- | --- | --- |  --- |
-Наш эксперимент |0.94 | 0.934 | 0.975
-Статья |0.964 | 0.961 | -
+Наш эксперимент |0.9625 | 0.9652 | 0.9934
+Статья |0.992 | 0.978 | -
 
 
 ### AlexNet with different bottleneck size (Masha)
@@ -114,4 +119,3 @@ N|Model |Frozen| Bottleneck | Domain head | Class head | A → W | D→ W | W→
 | :--- | :---: | :---: | :---: | :---: |
 | **resnet50_no_crop**| 1.0 |0.85156 |1.0 | 0.84766|
 | **resnet50_with_crop**|  1.0 | 0.83984 | 1.0 | 0.82161 |
-
