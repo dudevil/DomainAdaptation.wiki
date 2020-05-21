@@ -36,33 +36,33 @@ See [Dima's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experi
 |Our (Masha) | 0.605 | 0.9231 | 0.9625 | - | - | - |
 
 ### A->W, D->W, W->D DANN and Source/Target only (Masha):
-(Среднее значение итоговой метрики в конце 200 эпохи)
+Final accuracy score averaged by 3 launches:
 
 #### A->W
 
-Результаты  |DANN  | Source-Only |Target-Only |
+Results  |DANN  | Source-Only |Target-Only |
 --- | --- | --- |  --- |
-Наш эксперимент |0.605 | 0.4748 | 0.9875
-Статья |0.73 | 0.642 | -
+Ours |0.605 | 0.4748 | 0.9875
+Paper |0.73 | 0.642 | -
 
 #### D->W
 
-Результаты  |DANN  | Source-Only |Target-Only |
+Results  |DANN  | Source-Only |Target-Only |
 --- | --- | --- |  --- |
-Наш эксперимент |0.9231 | 0.9214 | 0.9875
-Статья |0.964 | 0.961 | -
+Ours |0.9231 | 0.9214 | 0.9875
+Paper |0.964 | 0.961 | -
 
 #### W->D
 
-Результаты  |DANN  | Source-Only |Target-Only |
+Results  |DANN  | Source-Only |Target-Only |
 --- | --- | --- |  --- |
-Наш эксперимент |0.9625 | 0.9652 | 0.9934
-Статья |0.992 | 0.978 | -
-
+Ours |0.9625 | 0.9652 | 0.9934
+Paper |0.992 | 0.978 | -
 
 ### AlexNet with different bottleneck size (Masha)
-[Masha's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experiments-(Masha))
-Сравнение архитектур с размерностью в bottleneck-слое 256 (из статьи) и 2048
+See [Masha's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experiments-(Masha))
+
+Comparison of the architectures with bottleneck size 256 (from the paper) and bottleneck size 2048
 
 ## DANN - ResNet50(Anya, Boris, Ivan, Katya, Masha)
 
@@ -181,5 +181,6 @@ dropout
 | **resnet50_with_crop**|  1.0 | 0.83984 | 1.0 | 0.82161 |
 
 ### Different input normalization for Alexnet backbone (Masha)
-[Masha's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experiments-(Masha))
-Сравнение различных вариантов нормализации изображений на входе сети
+See [Masha's experiments](https://github.com/dudevil/DomainAdaptation/wiki/Experiments-(Masha))
+
+Comparison of the different input normalizations
