@@ -96,8 +96,8 @@ N|Model |Frozen| Bottleneck | Domain head | Class head | A → W | D→ W | W→
 22|DANN Rich ResNet Frozen 141 Bottleneck 1024 (Anya)| 141 | 1024 | vanilla |  get_resnet50_rich_classifier |**0.87891** | | | | | **0.71626** |
 23|DANN Rich ResNet Frozen 141 Bottleneck 2048 (Anya)| 141 | 2048 | vanilla |  get_resnet50_rich_classifier |0.86068 | | | | |  0.6985 |
 |||||||
-24|Resnet_vanilla(Katya) |141 | 2048 | vanilla | vanilla |0.78255|||||||
-25|Resnet_domain_dropout(Katya)|141 | 2048 | dropout | vanilla |0.85286||||||
+24|Resnet_vanilla(Katya) |141 | 2048 | vanilla | get_resnet50 |0.78255|||||||
+25|Resnet_domain_dropout(Katya)|141 | 2048 | dropout | get_resnet50 |0.85286||||||
 26|Resnet_domain_and_class_dropout(Katya) |141 | 2048 | dropout | dropout |0.85156 | |||||
 27|DANN ResNet50 domain dropout Bottleneck 256 (Masha)|? | 256 | dropout | ? |0.857 ||||||
 28|dropout domain head (Boris) | ? | ? | dropout | ? |0.82292 | 0.97656 | 0.99375 | 0.78125 | 0.64453 | 0.66264 |
@@ -106,6 +106,50 @@ N|Model |Frozen| Bottleneck | Domain head | Class head | A → W | D→ W | W→
 31|vanilla domain head - 141 layer freeze(Ivan-exp1)|141|?|vanilla|?|0.8451|0.9349|0.9754|**0.7969**|**0.6719**| 0.6893 |
 32|without domain loss 141 layer freeze (Ivan-exp1) |141 |?| ?| ?|0.7604|0.9674 | 0.9911 | 0.7924 | 0.6403 | 0.6317 |
 33|test5 classificator - 141 layer freeze(Ivan-exp5)|141|?|?|?| 0.8503 | 0.9154 | 0.9263 | 0.7902 | 0.6708 | 0.7109 |
+
+#### Class heads at table:
+
+get_resnet50 (== vanilla): 
+`nn.Sequential(nn.Linear(2048, CLASSES_CNT))`
+
+get_resnet50_righ_classifier: 
+`nn.Sequential(	
+	nn.Linear(2048, 2048),
+	nn.BatchNorm1d(2048),
+	nn.Dropout2d(),
+	nn.ReLU(),
+	nn.Linear(2048, domain_input_len),
+	nn.BatchNorm1d(domain_input_len),
+	nn.ReLU(),
+	nn.Linear(domain_input_len, CLASSES_CNT))`
+
+dropout: 
+`nn.Sequential(nn.Linear(2048, 1024), 
+nn.ReLU(), nn.Dropout(0.5), nn.Linear(1024, CLASSES_CNT))
+`
+#### Dropout heads at table:
+
+vanilla
+`nn.Sequential(
+        nn.Linear(domain_input_len, 1024),
+        nn.BatchNorm1d(1024),
+        nn.ReLU(),
+        nn.Linear(1024, 1024),
+        nn.BatchNorm1d(1024),
+        nn.ReLU(),
+        nn.Linear(1024, 1)
+    )`
+
+dropout
+`nn.Sequential(
+        nn.Linear(domain_input_len, 1024),
+        nn.ReLU(),
+        nn.Dropout(0.5),
+        nn.Linear(1024, 1024),
+        nn.ReLU(),
+        nn.Dropout(0.5),
+        nn.Linear(1024, 1)
+    )`
 
 ### A->W experiments with different dropouts (Katya)
 | EXP name |  domain head | adaptation block usage |domain dropout | class dropout | Source best acc | Target best acc | Source final acc | Target final acc |
